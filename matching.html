@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Find your perfect skill match - AI-powered mentor and learner recommendations.">
+    <title>Skill Matching - SkillSwap</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo"><svg viewBox="0 0 32 32" fill="none">
+                    <circle cx="16" cy="16" r="14" stroke="url(#g1)" stroke-width="3" />
+                    <path d="M10 16l4 4 8-8" stroke="url(#g1)" stroke-width="2.5" stroke-linecap="round"
+                        stroke-linejoin="round" />
+                    <defs>
+                        <linearGradient id="g1" x1="0" y1="0" x2="32" y2="32">
+                            <stop stop-color="#7c3aed" />
+                            <stop offset="1" stop-color="#06b6d4" />
+                        </linearGradient>
+                    </defs>
+                </svg>SkillSwap</a>
+            <div class="nav-links" id="navLinks">
+                <a href="index.html">Home</a><a href="profile.html">Profile</a><a href="dashboard.html">Dashboard</a><a
+                    href="matching.html">Matching</a><a href="chat.html">Chat</a><a href="feedback.html">Feedback</a><a
+                    href="login.html" class="nav-cta">Get Started</a>
+            </div>
+            <button class="mobile-toggle" id="mobileToggle"
+                aria-label="Toggle menu"><span></span><span></span><span></span></button>
+        </div>
+    </nav>
+
+    <div class="page-padded">
+        <div class="section">
+            <div class="section-header animate-on-scroll">
+                <span class="badge">AI Matching</span>
+                <h2>Your Perfect Skill Matches</h2>
+                <p>Our AI has found these peers based on your skill profile and learning goals.</p>
+            </div>
+
+            <!-- Filter Bar -->
+            <div class="filter-bar" style="padding:0 2rem;">
+                <div class="search-box">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="11" cy="11" r="8" />
+                        <path d="m21 21-4.3-4.3" />
+                    </svg>
+                    <input type="text" placeholder="Search by name, skill, or topic..." id="searchInput">
+                </div>
+                <button class="filter-chip active">All</button>
+                <button class="filter-chip">Mentors</button>
+                <button class="filter-chip">Learners</button>
+                <button class="filter-chip">Online Now</button>
+            </div>
+
+            <!-- Mentor Cards Grid -->
+            <div class="mentor-grid" style="padding:0 2rem;">
+                <div class="mentor-card animate-on-scroll">
+                    <div class="mentor-avatar">PS</div>
+                    <h3>Priya Singh</h3>
+                    <p class="role">Mentor • UI/UX Design</p>
+                    <div class="match-score">🎯 95% Match</div>
+                    <div class="skills-tags">
+                        <span class="skill-tag">Figma</span><span class="skill-tag">UI Design</span><span
+                            class="skill-tag">Prototyping</span><span class="skill-tag">UX Research</span>
+                    </div>
+                    <p style="font-size:0.85rem;color:var(--text-muted);margin-bottom:1rem;">4.8 ⭐ • 32 sessions • NIT
+                        Warangal</p>
+                    <button class="btn btn-primary btn-sm connect-btn" style="width:100%;justify-content:center;">🤝
+                        Connect</button>
+                </div>
+
+                <div class="mentor-card animate-on-scroll">
+                    <div class="mentor-avatar" style="background:linear-gradient(135deg,#3b82f6,#06b6d4);">RK</div>
+                    <h3>Rahul Kumar</h3>
+                    <p class="role">Mentor • Cloud Computing</p>
+                    <div class="match-score">🎯 92% Match</div>
+                    <div class="skills-tags">
+                        <span class="skill-tag">AWS</span><span class="skill-tag">Docker</span><span
+                            class="skill-tag">Kubernetes</span><span class="skill-tag">DevOps</span>
+                    </div>
+                    <p style="font-size:0.85rem;color:var(--text-muted);margin-bottom:1rem;">4.9 ⭐ • 45 sessions • IIT
+                        Bombay</p>
+                    <button class="btn btn-primary btn-sm connect-btn" style="width:100%;justify-content:center;">🤝
+                        Connect</button>
+                </div>
+
+                <div class="mentor-card animate-on-scroll">
+                    <div class="mentor-avatar" style="background:linear-gradient(135deg,#06b6d4,#10b981);">NK</div>
+                    <h3>Neha Kapoor</h3>
+                    <p class="role">Learner • Machine Learning</p>
+                    <div class="match-score">🎯 89% Match</div>
+                    <div class="skills-tags">
+                        <span class="skill-tag">JavaScript</span><span class="skill-tag">React</span><span
+                            class="skill-tag">Node.js</span>
+                    </div>
+                    <p style="font-size:0.85rem;color:var(--text-muted);margin-bottom:1rem;">4.7 ⭐ • 18 sessions • BITS
+                        Pilani</p>
+                    <button class="btn btn-primary btn-sm connect-btn" style="width:100%;justify-content:center;">🤝
+                        Connect</button>
+                </div>
+
+                <div class="mentor-card animate-on-scroll">
+                    <div class="mentor-avatar" style="background:linear-gradient(135deg,#f59e0b,#ef4444);">AJ</div>
+                    <h3>Amit Joshi</h3>
+                    <p class="role">Mentor • Blockchain</p>
+                    <div class="match-score">🎯 87% Match</div>
+                    <div class="skills-tags">
+                        <span class="skill-tag">Solidity</span><span class="skill-tag">Web3</span><span
+                            class="skill-tag">Smart Contracts</span>
+                    </div>
+                    <p style="font-size:0.85rem;color:var(--text-muted);margin-bottom:1rem;">4.6 ⭐ • 22 sessions • VIT
+                        Vellore</p>
+                    <button class="btn btn-primary btn-sm connect-btn" style="width:100%;justify-content:center;">🤝
+                        Connect</button>
+                </div>
+
+                <div class="mentor-card animate-on-scroll">
+                    <div class="mentor-avatar" style="background:linear-gradient(135deg,#ec4899,#a78bfa);">SD</div>
+                    <h3>Sneha Desai</h3>
+                    <p class="role">Mentor • React Native</p>
+                    <div class="match-score">🎯 85% Match</div>
+                    <div class="skills-tags">
+                        <span class="skill-tag">React Native</span><span class="skill-tag">Flutter</span><span
+                            class="skill-tag">Mobile Dev</span>
+                    </div>
+                    <p style="font-size:0.85rem;color:var(--text-muted);margin-bottom:1rem;">4.8 ⭐ • 28 sessions • IIIT
+                        Hyderabad</p>
+                    <button class="btn btn-primary btn-sm connect-btn" style="width:100%;justify-content:center;">🤝
+                        Connect</button>
+                </div>
+
+                <div class="mentor-card animate-on-scroll">
+                    <div class="mentor-avatar" style="background:linear-gradient(135deg,#10b981,#3b82f6);">VP</div>
+                    <h3>Vikram Patel</h3>
+                    <p class="role">Learner • Data Structures</p>
+                    <div class="match-score">🎯 83% Match</div>
+                    <div class="skills-tags">
+                        <span class="skill-tag">Python</span><span class="skill-tag">SQL</span><span
+                            class="skill-tag">Data Analysis</span>
+                    </div>
+                    <p style="font-size:0.85rem;color:var(--text-muted);margin-bottom:1rem;">4.5 ⭐ • 12 sessions • NIT
+                        Surathkal</p>
+                    <button class="btn btn-primary btn-sm connect-btn" style="width:100%;justify-content:center;">🤝
+                        Connect</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <h3><span>SkillSwap</span> Platform</h3>
+                <p>Empowering students to learn and grow together through AI-powered peer-to-peer skill exchange.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Platform</h4><a href="matching.html">Find Mentors</a><a href="profile.html">Skill Profiles</a><a
+                    href="dashboard.html">Dashboard</a>
+            </div>
+            <div class="footer-col">
+                <h4>Resources</h4><a href="#">Help Center</a><a href="#">Community</a><a
+                    href="feedback.html">Feedback</a>
+            </div>
+            <div class="footer-col">
+                <h4>Team</h4><a href="#">About Us</a><a href="#">Contact</a><a href="#">Privacy Policy</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 SkillSwap Platform. Built with ❤️ for students.</p>
+            <div class="footer-socials"><a href="#">𝕏</a><a href="#">⌨</a><a href="#">in</a></div>
+        </div>
+    </footer>
+    <script src="app.js"></script>
+</body>
+
+</html>

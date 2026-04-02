@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Smart Peer Skill Exchange Platform - Connect with peers, learn new skills, and teach what you know through AI-powered matching.">
+    <title>SkillSwap - Smart Peer Skill Exchange Platform</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">
+                <svg viewBox="0 0 32 32" fill="none">
+                    <circle cx="16" cy="16" r="14" stroke="url(#g1)" stroke-width="3" />
+                    <path d="M10 16l4 4 8-8" stroke="url(#g1)" stroke-width="2.5" stroke-linecap="round"
+                        stroke-linejoin="round" />
+                    <defs>
+                        <linearGradient id="g1" x1="0" y1="0" x2="32" y2="32">
+                            <stop stop-color="#7c3aed" />
+                            <stop offset="1" stop-color="#06b6d4" />
+                        </linearGradient>
+                    </defs>
+                </svg>
+                SkillSwap
+            </a>
+            <div class="nav-links" id="navLinks">
+                <a href="index.html">Home</a>
+                <a href="profile.html">Profile</a>
+                <a href="dashboard.html">Dashboard</a>
+                <a href="matching.html">Matching</a>
+                <a href="chat.html">Chat</a>
+                <a href="feedback.html">Feedback</a>
+                <a href="login.html" class="nav-cta">Get Started</a>
+            </div>
+            <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-particles">
+            <div class="particle" style="top:15%;left:20%"></div>
+            <div class="particle" style="top:20%;left:80%"></div>
+            <div class="particle" style="top:60%;left:10%"></div>
+            <div class="particle" style="top:80%;left:70%"></div>
+            <div class="particle" style="top:30%;left:30%"></div>
+            <div class="particle" style="top:70%;left:50%"></div>
+        </div>
+        <div class="hero-content">
+
+            <h1>Learn, Teach &amp; Grow with <span class="gradient-text">Smart Skill Exchange</span></h1>
+            <p>Connect with peers who share your passion for learning. Our AI matches you with the perfect mentor or
+                learner, making skill exchange effortless and rewarding.</p>
+            <div class="hero-buttons">
+                <a href="login.html" class="btn btn-primary">Get Started Free →</a>
+                <a href="#features" class="btn btn-outline">Explore Features</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats-section">
+        <div class="stats-grid">
+            <div class="stat-item animate-on-scroll">
+                <h3><span class="gradient-text" data-count="5000" data-suffix="+">0</span></h3>
+                <p>Active Students</p>
+            </div>
+            <div class="stat-item animate-on-scroll">
+                <h3><span class="gradient-text" data-count="320" data-suffix="+">0</span></h3>
+                <p>Skills Available</p>
+            </div>
+            <div class="stat-item animate-on-scroll">
+                <h3><span class="gradient-text" data-count="12000" data-suffix="+">0</span></h3>
+                <p>Sessions Completed</p>
+            </div>
+            <div class="stat-item animate-on-scroll">
+                <h3><span class="gradient-text" data-count="98" data-suffix="%">0</span></h3>
+                <p>Satisfaction Rate</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="section" id="features">
+        <div class="section-header animate-on-scroll">
+            <span class="badge">Features</span>
+            <h2>Everything You Need to Learn & Grow</h2>
+            <p>Our platform is packed with powerful features designed to make peer-to-peer learning seamless and
+                enjoyable.</p>
+        </div>
+        <div class="features-grid">
+            <div class="feature-card animate-on-scroll">
+                <div class="feature-icon">🤖</div>
+                <h3>AI-Based Skill Matching</h3>
+                <p>Our intelligent algorithm analyzes your skills and goals to find the perfect learning partner,
+                    ensuring productive and personalized matches.</p>
+            </div>
+            <div class="feature-card animate-on-scroll">
+                <div class="feature-icon">👥</div>
+                <h3>Peer-to-Peer Learning</h3>
+                <p>Learn directly from experienced peers and teach others what you know. Build meaningful connections
+                    through knowledge exchange.</p>
+            </div>
+            <div class="feature-card animate-on-scroll">
+                <div class="feature-icon">📋</div>
+                <h3>Skill Profiles</h3>
+                <p>Create detailed skill profiles showcasing what you can teach and want to learn. Track your progress
+                    and growth over time.</p>
+            </div>
+            <div class="feature-card animate-on-scroll">
+                <div class="feature-icon">🏆</div>
+                <h3>Gamification & Rewards</h3>
+                <p>Earn badges, climb leaderboards, and collect points as you learn and teach. Stay motivated with our
+                    achievement system.</p>
+            </div>
+            <div class="feature-card animate-on-scroll">
+                <div class="feature-icon">💬</div>
+                <h3>Chat & Video Sessions</h3>
+                <p>Connect instantly through real-time chat and video calls. Collaborate seamlessly with screen sharing
+                    and resource exchange.</p>
+            </div>
+            <div class="feature-card animate-on-scroll">
+                <div class="feature-icon">📅</div>
+                <h3>Session Scheduling</h3>
+                <p>Easily schedule learning sessions that fit your calendar. Get reminders and never miss a session with
+                    your mentor.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section class="section" style="background: var(--bg-secondary);">
+        <div class="section-header animate-on-scroll">
+            <span class="badge">How It Works</span>
+            <h2>Start Learning in 3 Simple Steps</h2>
+            <p>Getting started is easy. Follow these steps and begin your learning journey today.</p>
+        </div>
+        <div class="features-grid" style="max-width:1000px;">
+            <div class="feature-card animate-on-scroll" style="text-align:center;">
+                <div class="feature-icon"
+                    style="margin:0 auto 1.5rem;background:linear-gradient(135deg,#7c3aed,#a78bfa);font-size:1.5rem;">1
+                </div>
+                <h3>Create Your Profile</h3>
+                <p>Sign up and list the skills you want to learn and teach. Our AI starts building your match profile
+                    immediately.</p>
+            </div>
+            <div class="feature-card animate-on-scroll" style="text-align:center;">
+                <div class="feature-icon"
+                    style="margin:0 auto 1.5rem;background:linear-gradient(135deg,#3b82f6,#818cf8);font-size:1.5rem;">2
+                </div>
+                <h3>Get Matched</h3>
+                <p>Our smart algorithm pairs you with the most compatible peers based on skills, availability, and
+                    learning style.</p>
+            </div>
+            <div class="feature-card animate-on-scroll" style="text-align:center;">
+                <div class="feature-icon"
+                    style="margin:0 auto 1.5rem;background:linear-gradient(135deg,#06b6d4,#3b82f6);font-size:1.5rem;">3
+                </div>
+                <h3>Start Learning</h3>
+                <p>Connect via chat or video, schedule sessions, and start exchanging knowledge. Earn rewards as you
+                    progress!</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <h3><span>SkillSwap</span> Platform</h3>
+                <p>Empowering students to learn and grow together through AI-powered peer-to-peer skill exchange. Built
+                    for the future of education.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Platform</h4>
+                <a href="matching.html">Find Mentors</a>
+                <a href="profile.html">Skill Profiles</a>
+                <a href="dashboard.html">Dashboard</a>
+                <a href="chat.html">Chat & Sessions</a>
+            </div>
+            <div class="footer-col">
+                <h4>Resources</h4>
+                <a href="#">Help Center</a>
+                <a href="#">Community</a>
+                <a href="#">Blog</a>
+                <a href="feedback.html">Feedback</a>
+            </div>
+            <div class="footer-col">
+                <h4>Team</h4>
+                <a href="#">About Us</a>
+                <a href="#">Careers</a>
+                <a href="#">Contact</a>
+                <a href="#">Privacy Policy</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 SkillSwap Platform. Built with ❤️ for students.</p>
+            <div class="footer-socials">
+                <a href="#" aria-label="Twitter">𝕏</a>
+                <a href="#" aria-label="GitHub">⌨</a>
+                <a href="#" aria-label="LinkedIn">in</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Chat and video sessions on SkillSwap - Connect with your peers in real-time.">
+    <title>Chat & Sessions - SkillSwap</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo"><svg viewBox="0 0 32 32" fill="none">
+                    <circle cx="16" cy="16" r="14" stroke="url(#g1)" stroke-width="3" />
+                    <path d="M10 16l4 4 8-8" stroke="url(#g1)" stroke-width="2.5" stroke-linecap="round"
+                        stroke-linejoin="round" />
+                    <defs>
+                        <linearGradient id="g1" x1="0" y1="0" x2="32" y2="32">
+                            <stop stop-color="#7c3aed" />
+                            <stop offset="1" stop-color="#06b6d4" />
+                        </linearGradient>
+                    </defs>
+                </svg>SkillSwap</a>
+            <div class="nav-links" id="navLinks">
+                <a href="index.html">Home</a><a href="profile.html">Profile</a><a href="dashboard.html">Dashboard</a><a
+                    href="matching.html">Matching</a><a href="chat.html">Chat</a><a href="feedback.html">Feedback</a><a
+                    href="login.html" class="nav-cta">Get Started</a>
+            </div>
+            <button class="mobile-toggle" id="mobileToggle"
+                aria-label="Toggle menu"><span></span><span></span><span></span></button>
+        </div>
+    </nav>
+
+    <div class="chat-page">
+        <div class="chat-container" style="margin-left:2rem;margin-right:2rem;">
+            <!-- Sidebar: Contacts -->
+            <div class="chat-sidebar">
+                <h3>💬 Messages</h3>
+                <div style="margin-bottom:1rem;">
+                    <input type="text" class="form-control" placeholder="Search conversations..."
+                        style="font-size:0.85rem;padding:0.6rem 1rem;border-radius:var(--radius-full);">
+                </div>
+                <div class="chat-contact active">
+                    <div class="chat-contact-avatar">PS</div>
+                    <div class="chat-contact-info">
+                        <h4>Priya Singh</h4>
+                        <p>Let's start with Figma basics!</p>
+                    </div>
+                    <div class="online-dot"></div>
+                </div>
+                <div class="chat-contact">
+                    <div class="chat-contact-avatar" style="background:linear-gradient(135deg,#3b82f6,#06b6d4);">RK
+                    </div>
+                    <div class="chat-contact-info">
+                        <h4>Rahul Kumar</h4>
+                        <p>I'll share the AWS resources...</p>
+                    </div>
+                    <div class="online-dot"></div>
+                </div>
+                <div class="chat-contact">
+                    <div class="chat-contact-avatar" style="background:linear-gradient(135deg,#06b6d4,#10b981);">NK
+                    </div>
+                    <div class="chat-contact-info">
+                        <h4>Neha Kapoor</h4>
+                        <p>Thanks for the ML tutorial!</p>
+                    </div>
+                </div>
+                <div class="chat-contact">
+                    <div class="chat-contact-avatar" style="background:linear-gradient(135deg,#f59e0b,#ef4444);">AJ
+                    </div>
+                    <div class="chat-contact-info">
+                        <h4>Amit Joshi</h4>
+                        <p>Smart contracts are fascinating</p>
+                    </div>
+                </div>
+                <div class="chat-contact">
+                    <div class="chat-contact-avatar" style="background:linear-gradient(135deg,#ec4899,#a78bfa);">SD
+                    </div>
+                    <div class="chat-contact-info">
+                        <h4>Sneha Desai</h4>
+                        <p>React Native session tomorrow?</p>
+                    </div>
+                    <div class="online-dot"></div>
+                </div>
+            </div>
+
+            <!-- Main Chat Area -->
+            <div class="chat-main">
+                <div class="chat-header-bar">
+                    <div class="chat-contact-avatar" style="width:36px;height:36px;font-size:0.75rem;">PS</div>
+                    <div>
+                        <h4 style="font-size:0.9rem;font-weight:600;">Priya Singh</h4>
+                        <p style="font-size:0.75rem;color:var(--success);">● Online</p>
+                    </div>
+                    <div style="margin-left:auto;display:flex;gap:0.5rem;">
+                        <button class="btn btn-secondary btn-sm">📞 Call</button>
+                        <button class="btn btn-secondary btn-sm">📹 Video</button>
+                    </div>
+                </div>
+
+                <div class="chat-messages" id="chatMessages">
+                    <div class="message received">
+                        <div>Hey Arjun! I saw you want to learn UI/UX Design. I'd love to help! 😊</div>
+                        <div class="time">10:30 AM</div>
+                    </div>
+                    <div class="message sent">
+                        <div>Hi Priya! That's awesome. I've been wanting to get into Figma for a while now.</div>
+                        <div class="time">10:32 AM</div>
+                    </div>
+                    <div class="message received">
+                        <div>Great! Let's start with the basics. I'll walk you through the interface and we can do a
+                            simple project together.</div>
+                        <div class="time">10:33 AM</div>
+                    </div>
+                    <div class="message sent">
+                        <div>Sounds perfect! And I can help you with Python and ML concepts in return. Fair trade? 🤝
+                        </div>
+                        <div class="time">10:35 AM</div>
+                    </div>
+                    <div class="message received">
+                        <div>Absolutely! Let's start with Figma basics today. I'll share my screen during our video
+                            session. Ready?</div>
+                        <div class="time">10:36 AM</div>
+                    </div>
+                    <div class="message sent">
+                        <div>Let's do it! 🚀</div>
+                        <div class="time">10:37 AM</div>
+                    </div>
+                </div>
+
+                <div class="chat-input-area">
+                    <input type="text" class="chat-input" placeholder="Type your message..." id="chatInput">
+                    <button class="chat-send-btn" id="chatSendBtn" aria-label="Send message">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <line x1="22" y1="2" x2="11" y2="13" />
+                            <polygon points="22 2 15 22 11 13 2 9 22 2" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Right Panel: Video & Info -->
+            <div class="chat-detail">
+                <div class="video-placeholder">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <polygon points="23 7 16 12 23 17 23 7" />
+                        <rect x="1" y="5" width="15" height="14" rx="2" ry="2" />
+                    </svg>
+                    <p>Start Video Session</p>
+                </div>
+
+                <div style="text-align:left;">
+                    <h4 style="font-size:0.95rem;font-weight:700;margin-bottom:0.75rem;">Session Details</h4>
+                    <div class="session-item">
+                        <div class="session-date"><span class="day">29</span><span class="month">Mar</span></div>
+                        <div class="session-info">
+                            <h4>UI/UX Basics</h4>
+                            <p>with Priya • 3:00 PM</p>
+                        </div>
+                    </div>
+                    <div class="session-item">
+                        <div class="session-date"><span class="day">31</span><span class="month">Mar</span></div>
+                        <div class="session-info">
+                            <h4>Python for ML</h4>
+                            <p>with Priya • 5:00 PM</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div style="margin-top:1.5rem;text-align:left;">
+                    <h4 style="font-size:0.95rem;font-weight:700;margin-bottom:0.75rem;">Shared Resources</h4>
+                    <div style="display:flex;flex-direction:column;gap:0.5rem;">
+                        <div class="badge-item" style="font-size:0.8rem;">📄 Figma_Basics.pdf</div>
+                        <div class="badge-item" style="font-size:0.8rem;">🔗 designresources.io</div>
+                        <div class="badge-item" style="font-size:0.8rem;">📄 UI_Principles.pdf</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
